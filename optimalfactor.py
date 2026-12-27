@@ -1,4 +1,5 @@
 
+from builtins import print, sorted
 from math import sqrt
 
 num = 36
@@ -13,3 +14,4 @@ for i in range(1, int(sqrt(num)) + 1):
 
 
 print(result)
+print("result", sorted(result))
